@@ -1,21 +1,27 @@
+
+// Zajednički stil za kartice.
+const cardStyle =
+  "rounded-[30px] border border-[#E7D8D3] bg-[#FFF9F7] p-7 shadow-sm md:p-8";
+
 export default function Experience() {
   return (
     <section
       id="experience"
-      className="mx-auto max-w-7xl px-6 py-20 md:px-12"
+      className="mx-auto max-w-7xl scroll-mt-28 px-6 py-20 md:px-12"
     >
-      <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-[#B68F8A]">
-        Experience & Education
+      <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#A77D77]">
+        My Journey
       </p>
 
-      <h2 className="text-4xl font-bold text-[#4E403D] md:text-5xl">
-        Learning, building, and growing
+      <h2 className="text-4xl font-semibold text-[#4E403D] md:text-5xl">
+        Experience & Education
       </h2>
 
-      <div className="mt-12 grid gap-6 lg:grid-cols-2">
-        {/* Experience card */}
-        <div className="rounded-[30px] border border-[#E7D8D3] bg-[#FFF9F7] p-8 shadow-[0_10px_30px_rgba(182,143,138,0.08)]">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#B68F8A]">
+      <div className="mt-10 grid gap-6 lg:grid-cols-2">
+
+        {/* Prva kartica: iskustvo. */}
+        <div className={cardStyle}>
+          <p className="text-sm font-semibold uppercase tracking-widest text-[#A77D77]">
             Experience
           </p>
 
@@ -23,64 +29,88 @@ export default function Experience() {
             Volunteer Web Development Instructor
           </h3>
 
-          <p className="mt-2 font-medium text-[#8A756F]">
-            ReDI School of Digital Integration | April 2026 – Present
+          <p className="mt-2 text-[#8A756F]">
+            ReDI School of Digital Integration
+            {" · "}April–December 2026
           </p>
 
-          <p className="mt-6 leading-8 text-[#6B5B57]">
-            I support learners in understanding JavaScript, HTML, and CSS
-            through practical exercises and hands-on guidance. This experience
-            has strengthened my communication skills, patience, and ability to
-            explain technical concepts in a clear and approachable way.
+          <p className="mt-5 leading-8 text-[#6B5B57]">
+            I helped learners understand JavaScript,
+            HTML, and CSS through practical exercises.
+            This experience taught me to explain
+            technical ideas clearly and adapt to
+            different ways of learning.
           </p>
 
-          <h3 className="mt-10 text-2xl font-semibold text-[#5C4B47]">
-            Academic Software Development Experience
+          {/* Sertifikat koji si dobila u decembru. */}
+          <p className="mt-4 rounded-xl bg-[#F1E4DF] px-4 py-3 text-sm text-[#7B5E57]">
+            Volunteer teaching certificate received
+            in December 2026.
+          </p>
+
+          <h3 className="mt-9 text-2xl font-semibold text-[#5C4B47]">
+            Academic Development Projects
           </h3>
 
-          <p className="mt-2 font-medium text-[#8A756F]">
-            VIA University College | 2025 – Present
+          <p className="mt-2 text-[#8A756F]">
+            VIA University College · 2025–Present
           </p>
 
-          <p className="mt-6 leading-8 text-[#6B5B57]">
-            Through coursework and collaborative projects, I have gained
-            hands-on experience in software development, object-oriented design,
-            databases, web development, and system modeling. I have also worked
-            in Scrum-based team environments, participating in planning,
-            stand-ups, and retrospectives.
+          <p className="mt-5 leading-8 text-[#6B5B57]">
+            Through coursework and team projects,
+            I work with software design, programming,
+            databases, and Scrum collaboration.
+            This is academic project experience,
+            not professional employment.
           </p>
         </div>
 
-        {/* Education card */}
-        <div className="rounded-[30px] border border-[#E7D8D3] bg-[#FFF9F7] p-8 shadow-[0_10px_30px_rgba(182,143,138,0.08)]">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#B68F8A]">
-            Education
+        {/* Druga kartica: obrazovanje i dodatno učenje. */}
+        <div className={cardStyle}>
+          <p className="text-sm font-semibold uppercase tracking-widest text-[#A77D77]">
+            Education & Learning
           </p>
 
           <h3 className="mt-4 text-2xl font-semibold text-[#5C4B47]">
-            Bachelor of Engineering in Software Technology Engineering
+            Software Technology Engineering
           </h3>
 
-          <p className="mt-2 font-medium text-[#8A756F]">
-            VIA University College | 2025 – Present
+          <p className="mt-2 text-[#8A756F]">
+            VIA University College · 2025–Present
           </p>
 
-          <p className="mt-6 leading-8 text-[#6B5B57]">
-            Building a strong academic foundation in software engineering,
-            programming, databases, system architecture, and web development.
+          <p className="mt-5 leading-8 text-[#6B5B57]">
+            Bachelor of Engineering studies covering
+            programming, databases, software architecture,
+            web development, and collaborative
+            software projects.
           </p>
 
-          <h3 className="mt-10 text-2xl font-semibold text-[#5C4B47]">
+          <h3 className="mt-9 text-2xl font-semibold text-[#5C4B47]">
             JavaScript Development Course
           </h3>
 
-          <p className="mt-2 font-medium text-[#8A756F]">
-            ReDI School of Digital Integration | 2023 – 2024
+          <p className="mt-2 text-[#8A756F]">
+            ReDI School of Digital Integration · 2023–2024
           </p>
 
-          <p className="mt-6 leading-8 text-[#6B5B57]">
-            Strengthened my web development fundamentals and gained practical
-            experience working with JavaScript and the basics of frontend
+          <p className="mt-4 leading-8 text-[#6B5B57]">
+            Developed a foundation in JavaScript
+            and frontend web development.
+          </p>
+
+          {/* Naziv AI značke ćemo precizirati. */}
+          <h3 className="mt-9 text-2xl font-semibold text-[#5C4B47]">
+            AI Learning Badge
+          </h3>
+
+          <p className="mt-2 text-[#8A756F]">
+            December 2026
+          </p>
+
+          <p className="mt-4 leading-8 text-[#6B5B57]">
+            Continued exploring artificial intelligence
+            and its potential applications in software
             development.
           </p>
         </div>

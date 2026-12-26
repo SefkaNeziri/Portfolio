@@ -1,44 +1,54 @@
-// About sekcija daje prirodan uvod o tebi.
+
+// Lični uvod bez preuveličavanja profesionalnog iskustva.
 export default function About() {
   return (
     <section
       id="about"
-      className="mx-auto max-w-7xl px-6 py-20 md:px-12"
+      className="mx-auto max-w-7xl scroll-mt-28 px-6 py-20 md:px-12"
     >
-      <div className="max-w-4xl">
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-[#B68F8A]">
-          About Me
+      <div className="max-w-3xl">
+
+        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#A77D77]">
+          A Little About Me
         </p>
 
-        <h2 className="text-4xl font-bold text-[#4E403D] md:text-5xl">
-          A little about me
+<h2 className="text-3xl font-semibold leading-tight text-[#4E403D] md:text-4xl">          Beyond Code: Curiosity, Creativity & Problem Solving.
         </h2>
 
-        <div className="mt-8 space-y-6 text-lg leading-8 text-[#6B5B57]">
-          <p>
-            I’m a Software Technology Engineering student at VIA University
-            College with a strong interest in full-stack development and a
-            genuine curiosity about how software works from end to end.
+        {/* Tekst o obrazovanju, motivaciji i iskustvu. */}
+<div className="mt-7 space-y-4 text-base leading-7 text-[#6B5B57]">          <p>
+            Hi, I&apos;m Sefka! I study Software Technology
+            Engineering at VIA University College in Denmark,
+            and I&apos;m working towards a career in
+            full-stack development.
           </p>
 
           <p>
-            What I enjoy most about development is turning an idea into
-            something real — understanding the problem, planning a solution,
-            building it step by step, and improving it along the way.
+            For me, programming is more than writing code.
+            I like asking why something works, exploring
+            different solutions, and gradually turning
+            a rough idea into a working application.
+            I especially enjoy connecting the frontend,
+            backend, and database into one clear experience.
           </p>
 
           <p>
-            Through my studies, I’ve worked with object-oriented programming,
-            web development, databases, system design, and Agile teamwork. I
-            also volunteer as a Web Development Instructor at ReDI School,
-            where I help learners understand JavaScript, HTML, and CSS through
-            practical exercises.
+            University projects have introduced me to
+            object-oriented programming, web development,
+            databases, software architecture, and Agile
+            teamwork. I also volunteered as a web development
+            instructor at ReDI School, helping learners
+            explore JavaScript, HTML, and CSS.
+            Teaching reminded me how valuable patience,
+            communication, and sharing knowledge are.
           </p>
 
           <p>
-            I’m currently looking for opportunities as a Junior Full-Stack
-            Developer where I can contribute, continue learning, and grow
-            through real-world development experience.
+            Outside coursework, I enjoy creating and
+            planning new software ideas. I&apos;m excited
+            to keep building, improving my skills,
+            and contributing to a development team
+            where I can learn from others.
           </p>
         </div>
       </div>
